@@ -1,0 +1,12 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+streamlit>=1.50,<2
+altair>=5,<7
+pyyaml>=6,<7
+pydantic>=2,<3
+python-dotenv>=1,<2
+openai>=1.59,<4
+langgraph>=1,<2
+langchain-openai>=1,<2
+langchain-core>=1,<2
+grandalf>=0.8,<1
