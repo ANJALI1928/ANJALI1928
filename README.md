@@ -22,6 +22,12 @@ I work at the intersection of artificial intelligence, statistical modelling and
 | [Delhi temperature forecasting](https://github.com/ANJALI1928/Delhi-Weather-Forecasting) | Chronological validation, forecasting baselines and uncertainty |
 | [Mumbai malaria modelling](https://github.com/ANJALI1928/Mumbai-Malaria-Epidemiological-Modelling) | Bayesian count models and mechanistic epidemiology |
 | [India air quality data](https://github.com/ANJALI1928/AQI-DATA/tree/master/scripts/india_aqi) | Data preprocessing and knowledge graph integration |
+| [Credit risk modelling](https://github.com/ANJALI1928/Credit_Risk_Modeling) | Reproducible UCI benchmark and holdout evaluation |
+| [Diabetes risk prediction](https://github.com/ANJALI1928/Machine_Learning-Diabetes_Risk_Prediction) | Leakage-aware educational classification benchmark |
+
+## Engineering practices
+
+Selected repositories include automated tests, documented data provenance, repeatable evaluation and continuous integration. Research projects are educational or exploratory; validation scope and limitations are documented in each repository.
 
 ## Technical expertise
 
