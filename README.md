@@ -22,7 +22,7 @@ Large Language Models · Healthcare AI · Agentic AI · Retrieval-Augmented Gene
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/ANJALI1928/ANJALI1928/tree/main/projects/manufacturing-copilot">Agentic Manufacturing Copilot</a></strong><br>
+<strong><a href="https://github.com/ANJALI1928/Agentic-Manufacturing-Copilot">Agentic Manufacturing Copilot</a></strong><br>
 Multi-agent manufacturing planning for inventory, supplier risk, production capacity and staffing scenarios.<br><br>
 <sub>Python · LangGraph · OpenAI · Streamlit</sub>
 </td>
