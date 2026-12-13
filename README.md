@@ -22,10 +22,9 @@ Large Language Models · Healthcare AI · Agentic AI · Retrieval-Augmented Gene
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/ANJALI1928/NCERT_CHATGPT">NCERT-GPT</a></strong><br>
-Textbook question answering with passage retrieval and source attribution.<br><br>
-<sub>Python · LangChain · ChromaDB · RAG</sub><br>
-<sub>Private repository</sub>
+<strong><a href="https://github.com/ANJALI1928/ANJALI1928/tree/main/projects/manufacturing-copilot">Agentic Manufacturing Copilot</a></strong><br>
+Multi-agent manufacturing planning for inventory, supplier risk, production capacity and staffing scenarios.<br><br>
+<sub>Python · LangGraph · OpenAI · Streamlit</sub>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/ANJALI1928/High_Dimensional_Data_Analysis_Breast_Tumor">Breast Cancer Proteomics</a></strong><br>
@@ -37,8 +36,7 @@ MSc thesis on sparse feature selection in high-dimensional tumour proteomics, us
 <td width="50%" valign="top">
 <strong><a href="https://github.com/ANJALI1928/Gen-AI-Research-Automation">GenAI Research Automation</a></strong><br>
 Article extraction, LLM-based summarisation and classification, cosine-similarity deduplication and content review.<br><br>
-<sub>Python · LLMs · Selenium · Flask</sub><br>
-<sub>Source code not yet published</sub>
+<sub>Python · LLMs · Flask · FAISS</sub>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/ANJALI1928/Mumbai-Malaria-Epidemiological-Modelling">Epidemiological Modelling</a></strong><br>
