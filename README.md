@@ -1,7 +1,6 @@
 <h1>Anjali Kanojia</h1>
 <p><strong>AI &amp; ML Engineer | Applied AI Research</strong><br>
-MSc Applied Statistics &amp; Informatics · IIT Bombay<br>
-’s-Hertogenbosch, Netherlands · No Sponsorship Required</p>
+MSc Applied Statistics &amp; Informatics · IIT Bombay</p>
 
 <p>
 <a href="https://anjali1928.github.io/">Portfolio</a> &nbsp;·&nbsp;
@@ -54,8 +53,7 @@ Bayesian analysis of ward-level malaria registrations, disease dynamics and inte
 | Organisation | Role | Period |
 | --- | --- | --- |
 | Apollo Global Management | Associate Data Scientist | Jul 2026 – Present |
-| Nomura Research Institute Consulting and Solutions | Senior Associate Consultant – Data Scientist | Apr 2025 – Jul 2026 |
-| Nomura Research Institute Consulting and Solutions | Associate Consultant – Data Scientist | Jul 2024 – Mar 2025 |
+| Nomura Research Institute Consulting and Solutions | Data Scientist | Jul 2024 – Jul 2026 |
 | IIT Madras · India Data Commons | Intern and Google Data Contributor | May – Aug 2023 |
 | Iracle Analytics | Data Analytics Intern | May – Aug 2022 |
 
