@@ -11,11 +11,11 @@ MSc Applied Statistics &amp; Informatics · IIT Bombay</p>
 
 ## About me
 
-I am an AI & ML Engineer with 3+ years of experience in machine learning, large language models and generative AI. My work spans AI agents, retrieval-augmented generation, statistical modelling and data pipelines, from research and model development to deployment across financial services, manufacturing and technology consulting.
+I work on large language model applications, agentic AI and statistical machine learning, with 3+ years of experience across financial services, manufacturing and technology consulting. My training in applied statistics informs how I approach model development, evaluation and uncertainty. My MSc research investigated sparse feature selection in high-dimensional breast cancer proteomics.
 
 ## Research interests
 
-Large Language Models · Healthcare AI · Agentic AI · Retrieval-Augmented Generation · Interpretable ML · Applied Deep Learning
+Large language models and retrieval-augmented generation · Agentic AI · Healthcare AI · Interpretable machine learning
 
 ## Research & Engineering Projects
 
@@ -23,11 +23,11 @@ Large Language Models · Healthcare AI · Agentic AI · Retrieval-Augmented Gene
 <tr>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/ANJALI1928/Agentic-Manufacturing-Copilot">Agentic Manufacturing Copilot</a></strong><br>
-Multi-agent manufacturing planning for inventory, supplier risk, production capacity and staffing scenarios.<br><br>
+LangGraph orchestration with deterministic inventory, capacity and staffing calculations. Public synthetic-data demo with six passing offline regression tests.<br><br>
 <sub>Python · LangGraph · OpenAI · Streamlit</sub>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/ANJALI1928/High_Dimensional_Data_Analysis_Breast_Tumor">Breast Cancer Proteomics</a></strong><br>
+<strong><a href="https://github.com/ANJALI1928/High-Dimensional-Data-Analysis-of-Breast-Cancer-Proteomics">Breast Cancer Proteomics</a></strong><br>
 MSc thesis on sparse feature selection in high-dimensional tumour proteomics, using data from 42 patients and over 8,000 protein variables.<br><br>
 <sub>R · Python · Sparse PCA · Robust Sparse Clustering</sub>
 </td>
@@ -35,16 +35,18 @@ MSc thesis on sparse feature selection in high-dimensional tumour proteomics, us
 <tr>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/ANJALI1928/Gen-AI-Research-Automation">GenAI Research Automation</a></strong><br>
-Article extraction, LLM-based summarisation and classification, cosine-similarity deduplication and content review.<br><br>
+Article extraction, structured LLM classification, FAISS similarity search and a Flask review interface. Sanitised public implementation.<br><br>
 <sub>Python · LLMs · Flask · FAISS</sub>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/ANJALI1928/Mumbai-Malaria-Epidemiological-Modelling">Epidemiological Modelling</a></strong><br>
-Bayesian analysis of ward-level malaria registrations, disease dynamics and intervention scenarios.<br><br>
+Hierarchical Bayesian count modelling of malaria registrations across 24 Mumbai wards, with held-out evaluation and mechanistic simulation.<br><br>
 <sub>Python · Bayesian Inference · Statistical Modelling</sub>
 </td>
 </tr>
 </table>
+
+Additional work: [Legal Document RAG](https://github.com/ANJALI1928/RAG-Solution-for-Legal-Automation) · [India AQI / Data Commons](https://github.com/ANJALI1928/AQI-DATA/blob/master/PORTFOLIO.md) · [Credit Risk Modelling](https://github.com/ANJALI1928/Credit-Risk-Modelling)
 
 ## Professional experience
 
