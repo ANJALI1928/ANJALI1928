@@ -53,7 +53,7 @@ Bayesian analysis of ward-level malaria registrations, disease dynamics and inte
 | Organisation | Role | Period |
 | --- | --- | --- |
 | Apollo Global Management | Associate Data Scientist | Jul 2026 – Present |
-| Nomura Research Institute Consulting and Solutions | Data Scientist | Jul 2024 – Jul 2026 |
+| Nomura Research Institute Consulting and Solutions | Data Science Consultant | Jul 2024 – Jul 2026 |
 | IIT Madras · India Data Commons | Intern and Google Data Contributor | May – Aug 2023 |
 | Iracle Analytics | Data Analytics Intern | May – Aug 2022 |
 
